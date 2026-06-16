@@ -1,4 +1,4 @@
 typing_extensions
-pytest==8.3.4
+pytest==9.0.3
 pydantic
 amazon-transcribe==0.6.4
