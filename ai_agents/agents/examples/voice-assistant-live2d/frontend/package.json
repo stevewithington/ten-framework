@@ -27,7 +27,7 @@
     "clsx": "^2.1.1",
     "live2d-motionsync": "0.0.4",
     "lucide-react": "^0.454.0",
-    "next": "^15.0.3",
+    "next": "^16.2.12",
     "pixi-live2d-display": "^0.4.0",
     "pixi.js": "^6.5.10",
     "react": "^18",
