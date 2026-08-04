@@ -10,4 +10,4 @@ name = "pil-demo-python"
 description = "PIL Demo Python extension template written in Python"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["pillow==11.1.0"]
+dependencies = ["pillow==12.3.0"]
